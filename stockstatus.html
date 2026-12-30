@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport"content="width=device, intial-scale=1">
+	<title>Stock Status</title>
+
+<style>
+
+    html{
+    	scroll-behavior: smooth;
+    }
+	h1 {
+		text-align: center;
+		background-color: #FF3DB7;
+		color: white;
+	}
+	h2{
+		text-align: margin-left;
+	}
+	header {
+		background-color: hotpink;
+		padding: 5px;
+		text-align: center;
+	}
+	nav {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 30px;
+		justify-content: center;
+		padding: 10px;
+	}
+	nav a {
+	   justify-content: center;
+	   color: black;
+	   text-decoration: underline;
+	   text-decoration: thickness: 3px;
+    }
+    nav a:hover {
+    	text-decoration-thickness: 2px;
+    }
+    table{
+    	margin: auto;
+    	border-collapse: collapse;
+    }
+    th, td {
+		border: 1px solid black;
+		padding: 20px;
+	}
+	.list{
+		text-align: margin-left;
+	}
+	.checklist {
+		padding-inline-start: 3rem;
+		line-height: 2.0;
+		font-weight: bold;
+	}
+	.checklist li:marker {
+		color: hotpink;
+	}
+	footer {
+		text-align: center;
+	}
+
+
+
+</style>
+
+</head>
+
+<body>
+<h1>Welcome to Cafe N Roastery</h1>
+    <header>
+    	<div class="division1">
+    		<h2>Product Management System</h2>
+    		<nav aria-label="Main navigation">
+    			<a href="C:\Users\User\OneDrive\Desktop\IMD318 (WEB)\latihan html\Cafe N Roastery\cafe.html"> Homepage</a>
+    			<a href="C:\Users\User\OneDrive\Desktop\IMD318 (WEB)\latihan html\Cafe N Roastery\listofproducts.html">List of Product</a>
+    			<a href="C:\Users\User\OneDrive\Desktop\IMD318 (WEB)\latihan html\Cafe N Roastery\tablestocks.html">Stock Management - Coffee</a>
+    			<a href="C:\Users\User\OneDrive\Desktop\IMD318 (WEB)\latihan html\Cafe N Roastery\stockstatus.html">Stock Management - Cafe</a>
+            </nav>
+        </div>
+    </header>
+
+<div>
+
+<p>The following table shows the stock management records for Cafe N Roastery</p>
+
+<table border="1">
+	<tr>
+		<th>No.</th>
+		<th>Item</th>
+		<th>Stock</th>
+		<th>Price</th>
+		<th>Available</th>
+		<th>Stock Status</th>
+		<th>Action</th>
+	</tr>
+
+	<tr>
+		<td>1</td>
+		<td>Espresso coffee beans</td>
+		<td>3kg</td>
+		<td>RM 120.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>2</td>
+		<td>Milk</td>
+		<td>10L</td>
+		<td>RM 100.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>3</td>
+		<td>Sugar</td>
+		<td>5kg</td>
+		<td>RM 50.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>4</td>
+		<td>Salt</td>
+		<td>2kg</td>
+		<td>RM 20.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>5</td>
+		<td>Matcha powder</td>
+		<td>5kg</td>
+		<td>RM 150.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>6</td>
+		<td>Cream cheese</td>
+		<td>5kg</td>
+		<td>RM 220.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>7</td>
+		<td>Flour</td>
+		<td>10kg</td>
+		<td>RM 180.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>8</td>
+		<td>Cocoa powder</td>
+		<td>5kg</td>
+		<td>RM 100.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>9</td>
+		<td>Choco chips</td>
+		<td>3kg</td>
+		<td>RM 80.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+	<tr>
+		<td>10</td>
+		<td>Butter</td>
+		<td>5kg</td>
+		<td>RM 190.00</td>
+		<td><select>
+			<option>Yes</option>
+			<option>No</option>
+		</select></td>
+		<td><select>
+		    <option>Sufficient</option>
+			<option>Insufficient</option>
+		</select></td>
+		<td><select>
+		    <option>No action</option>
+			<option>Reorder</option>
+		</select></td>
+	</tr>
+
+
+
+
+</body>
+</html>
